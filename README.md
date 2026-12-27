@@ -1,0 +1,6 @@
+﻿# fannn+writehelper Releases
+
+This public repository hosts compiled Windows release installers and checksums (latest.yml, SHA256SUMS.txt) for annn+writehelper auto-updates.
+
+No source code is stored here.
+
